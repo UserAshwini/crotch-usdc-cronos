@@ -10,7 +10,7 @@ dataSources:
     source:
       address: "0xe6bDd15F09BB034BCd86Cac666D6D4f86061795b"
       abi: Contract
-      startBlock: 0
+      startBlock: 36201770
     mapping:
       kind: ethereum/events
       apiVersion: 0.0.9
